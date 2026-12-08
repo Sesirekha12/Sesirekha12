@@ -33,11 +33,14 @@ PHP, MySQL, HTML, CSS and JavaScript.
 - Line Follower Robot
 - Maze Solver Robot
 
+
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sesirekha12&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sesirekha12&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sesirekha12&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Sesirekha12&theme=tokyonight)
 
 ## 🎯 Current Goals
 
