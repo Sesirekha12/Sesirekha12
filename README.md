@@ -49,7 +49,7 @@ PHP, MySQL, HTML, CSS and JavaScript.
 - Explore cloud technologies.
 
 ## 🤝 Connect With Me
-
+[Linkedin](https://www.linkedin.com/in/sesi-rekha-daredla-78797a322)
 [GitHub](https://github.com/Sesirekha12)
 
 ---
